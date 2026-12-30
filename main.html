@@ -12,64 +12,61 @@
 </script>
 <h1>Job Application Form</h1>
 
-    <form action="#" method="post">
+   <form action="#" method="post">
+    <div class="field">
+      <label for="name">Name *</label>
+      <input type="text" id="name" name="name" required>
+    </div>
 
-        <!-- Name -->
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name" required>
-        <br><br>
+    <div class="field">
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" required>
+    </div>
 
-        <!-- Email -->
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" required>
-        <br><br>
+    <fieldset>
+      <legend>Gender *</legend>
+      <input type="radio" id="male" name="gender" value="male" required>
+      <label for="male">Male</label>
 
-        <!-- Gender -->
-		<label>Gender:</label>
-		
-		<input type="radio" id="male" name="gender" value="Male" required>
-		<label for="male">Male</label>
-		
-		<input type="radio" id="female" name="gender" value="Female">
-		<label for="female">Female</label>
-		
-		<input type="radio" id="other" name="gender" value="Other">
-		<label for="other">Other</label>
-        <br><br>
+      <input type="radio" id="female" name="gender" value="female" required>
+      <label for="female">Female</label>
 
-        <!-- Laptop Brands -->
-        <label for="laptop">Laptop Brand:</label>
-        <select id="laptop" name="laptop">
-            <option value="Apple">Apple</option>
-            <option value="Asus">Asus</option>
-            <option value="HP">HP</option>
-        </select>
-        <br><br>
+      <input type="radio" id="other" name="gender" value="other" required>
+      <label for="other">Other</label>
+    </fieldset>
 
-        <!-- Age -->
-        <label for="age">Age:</label>
-        <input type="number" id="age" name="age" required>
-        <br><br>
+    <div class="field">
+      <label for="laptop">Laptop Brands</label>
+      <select id="laptop" name="laptop">
+        <option value="apple">Apple</option>
+        <option value="asus">Asus</option>
+        <option value="hp">HP</option>
+      </select>
+    </div>
 
-        <!-- Date of Birth -->
-        <label for="dob">Date of Birth:</label>
-        <input type="date" id="dob" name="dob" required>
-        <br><br>
+    <div class="field">
+      <label for="age">Age *</label>
+      <input type="number" id="age" name="age" min="0" required>
+    </div>
 
-        <!-- Password -->
-        <label for="password">Password:</label>
-        <input type="password" id="password" name="password" required>
-        <br><br>
+    <div class="field">
+      <label for="dob">Date of Birth *</label>
+      <input type="date" id="dob" name="dob" required>
+    </div>
 
-        <!-- Portfolio URL -->
-        <label for="portfolio">Portfolio URL:</label>
-        <input type="url" id="portfolio" name="portfolio">
-        <br><br>
+    <div class="field">
+      <label for="password">Password *</label>
+      <input type="password" id="password" name="password" required>
+    </div>
 
-        <!-- Submit Button -->
-        <button type="submit">Submit</button>
+    <div class="field">
+      <label for="portfolio">Portfolio URL</label>
+      <input type="url" id="portfolio" name="portfolio">
+    </div>
 
-    </form>
+    <button type="submit">Submit</button>
+  </form>
+
 
 
 </body>
